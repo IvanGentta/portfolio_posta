@@ -5,6 +5,9 @@ import Inicio from "./inicio/page";
 import Projects from "./projects/page";
 import News from "./news/page";
 
+// Fuerza a Next.js a consultar Supabase en cada visita (sin caché estático)
+export const revalidate = 60;
+
 export default function Home() {
   return (
     <div className="relative flex flex-col min-h-screen w-full max-w-6xl px-6 md:px-20 mx-auto overflow-hidden">
