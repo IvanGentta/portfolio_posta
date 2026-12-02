@@ -11,4 +11,4 @@ jobs:
     steps:
       - name: Ping keep-alive endpoint
         run: |
-          curl -X GET https://portfolio-ivangentta.vercel.app/api/keep-alive
+          curl -f -s -S https://portfolio-ivangentta.vercel.app/api/keep-alive
